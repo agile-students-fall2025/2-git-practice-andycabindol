@@ -9,3 +9,6 @@ Google is introducing a new tool for learning where you can transform any PDF in
 
 ##### My thoughts
 I find this interesting because as someone who struggled with reading when I was younger, this tool would've been very useful for me. If kids and even high schoolers know how to interact with AI and computers, think about what they'd be able to create in the future!
+
+##### Aaqila's thoughts
+This is really interesting and the fact that this is unique to you is really intriguing. As AI continues to develop and be used to leverage studies, I do find it interesting to see how students will use it in the future to be more creative as a whole. There are various ways students are now using AI to leverage their studies, and it's always interesting to see how it continues to develop. 
