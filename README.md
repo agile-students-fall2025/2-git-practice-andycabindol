@@ -12,3 +12,6 @@ I find this interesting because as someone who struggled with reading when I was
 
 ##### Aaqila's thoughts
 This is really interesting and the fact that this is unique to you is really intriguing. As AI continues to develop and be used to leverage studies, I do find it interesting to see how students will use it in the future to be more creative as a whole. There are various ways students are now using AI to leverage their studies, and it's always interesting to see how it continues to develop. 
+
+##### Haroon's comment
+I think this tool is fascinating! As someone who enjoys exploring AI in education, I can see how it could really empower students to learn in ways that suit them best. It also highlights how AI can supplement traditional learning rather than replace it. I’m curious to see how students and teachers will adopt this in the coming years.
